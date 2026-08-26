@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="417.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.registrousuario.UserFormController">
+   <children>
+      <Label layoutX="132.0" layoutY="14.0" text="Registro de Usuario" textOverrun="CENTER_WORD_ELLIPSIS">
+         <font>
+            <Font name="Times New Roman Bold" size="18.0" />
+         </font></Label>
+      <Label layoutX="150.0" layoutY="56.0" text="Nombre Completo:">
+         <font>
+            <Font name="Times New Roman" size="15.0" />
+         </font></Label>
+      <TextField fx:id="txtName" layoutX="41.0" layoutY="74.0" prefHeight="34.0" prefWidth="334.0" promptText="Escriba su nombre">
+         <font>
+            <Font name="Times New Roman" size="14.0" />
+         </font></TextField>
+      <Label layoutX="183.0" layoutY="118.0" text="Usuario:">
+         <font>
+            <Font name="Times New Roman" size="15.0" />
+         </font></Label>
+      <TextField fx:id="txtUser" layoutX="42.0" layoutY="136.0" prefHeight="34.0" prefWidth="334.0" promptText="Escriba su usuario">
+         <font>
+            <Font name="Times New Roman" size="14.0" />
+         </font></TextField>
+      <Label layoutX="173.0" layoutY="181.0" text="Contraseña:">
+         <font>
+            <Font name="Times New Roman" size="15.0" />
+         </font></Label>
+      <PasswordField fx:id="txtPassword" layoutX="42.0" layoutY="199.0" prefHeight="33.0" prefWidth="334.0" promptText="Escriba su contraseña">
+         <font>
+            <Font name="Times New Roman" size="14.0" />
+         </font>
+      </PasswordField>
+      <Button fx:id="btnShow" alignment="CENTER" contentDisplay="CENTER" layoutX="149.0" layoutY="248.0" mnemonicParsing="false" onAction="#mostrarDatos" prefHeight="40.0" prefWidth="117.0" style="-fx-background-color: #C9E1FC;" text="Mostrar Datos" textAlignment="CENTER" textFill="#3e565b">
+         <font>
+            <Font name="Times New Roman" size="15.0" />
+         </font></Button>
+      <Label fx:id="lblInformation" layoutX="42.0" layoutY="312.0" text="Información pendiente...">
+         <font>
+            <Font name="Times New Roman" size="15.0" />
+         </font></Label>
+   </children>
+</AnchorPane>
