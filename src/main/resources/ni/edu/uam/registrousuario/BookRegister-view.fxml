@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="479.0" prefWidth="525.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.registrousuario.BookRegisterController">
+   <children>
+      <Label layoutX="27.0" layoutY="14.0" text="Registro de Libro">
+         <font>
+            <Font name="Times New Roman Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="27.0" layoutY="53.0" text="Complete la información para agregar un nuevo libro al catálogo.">
+         <font>
+            <Font name="Times New Roman" size="14.0" />
+         </font>
+      </Label>
+      <Line endX="393.6000061035156" layoutX="115.0" layoutY="84.0" startX="-100.0" stroke="#bfbaba" />
+      <Label layoutX="27.0" layoutY="109.0" text="Título del libro:">
+         <font>
+            <Font name="Times New Roman Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtTitulo" layoutX="174.0" layoutY="104.0" prefHeight="28.0" prefWidth="310.0" promptText="Ingrese el título del libro">
+         <font>
+            <Font name="Times New Roman" size="13.0" />
+         </font></TextField>
+      <Label layoutX="27.0" layoutY="150.0" text="Autor:">
+         <font>
+            <Font name="Times New Roman Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtAutor" layoutX="174.0" layoutY="145.0" prefHeight="26.0" prefWidth="310.0" promptText="Ingrese el nombre del autor">
+         <font>
+            <Font name="Times New Roman" size="13.0" />
+         </font></TextField>
+      <Label layoutX="27.0" layoutY="192.0" text="ISBN:">
+         <font>
+            <Font name="Times New Roman Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtISBN" layoutX="174.0" layoutY="187.0" prefHeight="26.0" prefWidth="310.0" promptText="Ingrese el ISBN (ej. 978-612-123456-7)">
+         <font>
+            <Font name="Times New Roman" size="13.0" />
+         </font></TextField>
+      <Label layoutX="27.0" layoutY="236.0" text="Categoría:">
+         <font>
+            <Font name="Times New Roman Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCategoria" layoutX="174.0" layoutY="231.0" prefHeight="26.0" prefWidth="310.0" promptText="Ingrese la categoría del libro">
+         <font>
+            <Font name="Times New Roman" size="13.0" />
+         </font></TextField>
+      <Label layoutX="26.0" layoutY="277.0" text="Precio (USD):">
+         <font>
+            <Font name="Times New Roman Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPrecio" layoutX="174.0" layoutY="273.0" prefHeight="26.0" prefWidth="310.0" promptText="Ingrese el precio del libro">
+         <font>
+            <Font name="Times New Roman" size="13.0" />
+         </font></TextField>
+      <Line endX="391.6000061035156" layoutX="117.0" layoutY="322.0" startX="-100.0" stroke="#bfbaba" />
+      <Label layoutX="27.0" layoutY="352.0" text="Clave administrativa:">
+         <font>
+            <Font name="Times New Roman Bold" size="14.0" />
+         </font></Label>
+      <PasswordField fx:id="txtClave" layoutX="174.0" layoutY="348.0" prefHeight="26.0" prefWidth="310.0" promptText="Ingrese la clave para confirmar">
+         <font>
+            <Font name="Times New Roman" size="13.0" />
+         </font>
+      </PasswordField>
+      <Label layoutX="174.0" layoutY="382.0" text="Esta clave es necesaria para guardar el registro." textFill="#565050">
+         <font>
+            <Font name="Times New Roman" size="13.0" />
+         </font></Label>
+      <Line endX="384.20001220703125" layoutX="118.0" layoutY="423.0" startX="-100.0" stroke="#bfbaba" />
+      <Button fx:id="btnClean" layoutX="308.0" layoutY="438.0" mnemonicParsing="false" onAction="#limpiarFormulario" prefHeight="28.0" prefWidth="65.0" text="Limpiar">
+         <font>
+            <Font name="Times New Roman" size="14.0" />
+         </font></Button>
+      <Button fx:id="btnSave" layoutX="384.0" layoutY="439.0" mnemonicParsing="false" onAction="#guardarLibroAlert" style="-fx-background-color: #6968FF#6968FF;" text="Guardar Libro" textFill="WHITE">
+         <font>
+            <Font name="Times New Roman" size="14.0" />
+         </font></Button>
+   </children>
+</AnchorPane>
